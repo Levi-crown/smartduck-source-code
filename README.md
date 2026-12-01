@@ -258,7 +258,7 @@ If you want the full source code, or you have a question about the project,
 message me on Telegram. Just tap a button below.
 
 <p align="center">
-  <a href="https://t.me/hachi0427">
+  <a href="https://t.me/levicrown">
     <img src="https://img.shields.io/badge/Telegram-Tap%20to%20chat-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Tap to chat on Telegram">
   </a>
 </p>
