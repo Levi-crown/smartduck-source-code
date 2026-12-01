@@ -255,14 +255,11 @@ smartduck-source-code/
 
 This repository only has part of the SmartDuck source code.
 If you want the full source code, or you have a question about the project,
-message me on Telegram or Facebook. Just tap a button below.
+message me on Telegram. Just tap a button below.
 
 <p align="center">
   <a href="https://t.me/hachi0427">
     <img src="https://img.shields.io/badge/Telegram-Tap%20to%20chat-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Tap to chat on Telegram">
-  </a>
-  <a href="https://web.facebook.com/chris.benedict.00">
-    <img src="https://img.shields.io/badge/Facebook-Tap%20to%20chat-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Tap to chat on Facebook">
   </a>
 </p>
 
